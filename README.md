@@ -1,49 +1,21 @@
 # Hi, I'm Dev Kumar Ray 👋
 
-Computer Engineering (AI Tools) student at Delhi Skill and
-Entrepreneurship University (DSEU), India.
+Computer Engineering (AI Tools) student @ DSEU.
 
-## About Me
-
-- Currently learning Python programming.
+- Currently learning Python and problem-solving.
 - Exploring Generative AI and Prompt Engineering.
-- Building projects using AI-assisted development.
-- Improving my programming and problem-solving skills.
-- Open to internship and learning opportunities.
+- Building projects through AI-assisted development.
 
-## Technical Skills
+### Skills & Tools
 
-**Programming:** Python (Fundamentals)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square)
+![Generative AI](https://img.shields.io/badge/Generative%20AI-333333?style=flat-square)
 
-**AI Tools:** ChatGPT, Generative AI, Prompt Engineering
+### Connect with me
 
-**Development Tools:** GitHub, Visual Studio Code
+[Portfolio](https://www.devxsploit.com) • [LinkedIn](https://www.linkedin.com/in/devxsploit) • [Email](mailto:devxsploit@gmail.com)
 
-**Computer Systems:** Windows, Linux, Computer Fundamentals
-
-## Projects
-
-### Python Practice
-Programming exercises and problem-solving challenges.
-
-### Python CLI Calculator
-A simple command-line calculator.
-
-### Snake Water Gun Game
-A terminal-based Python game.
-
-### PhishGuard
-An AI-assisted phishing detection project.
-
-### Predictive Analytics Engine
-An AI-assisted predictive analytics experiment.
-
-## Connect With Me
-
-- [Portfolio](https://www.devxsploit.com)
-- [LinkedIn](https://www.linkedin.com/in/devxsploit)
-- [Email](mailto:devxsploit@gmail.com)
-
----
-
-Learning. Building. Improving.
+*Learning by building.*
